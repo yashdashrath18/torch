@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="TORCH banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09090B"/>
+      <stop offset="1" stop-color="#713F12"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#FDE047" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#FDE047" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="34" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="34" fill="url(#glow)"/>
+  <circle cx="1120" cy="-70" r="190" fill="#FDBA74" opacity="0.13"/>
+  <circle cx="35" cy="380" r="170" fill="#FDE047" opacity="0.12"/>
+  <circle cx="830" cy="180" r="58" fill="#FDE047"/><path d="M875 135 L1140 55 V305 L875 225Z" fill="#FDE047" opacity="0.38"/><path d="M875 155 L1140 105 V255 L875 205Z" fill="#FDBA74" opacity="0.45"/>
+  <text x="64" y="72" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="5" fill="#FDE047">YASH DASHRATH</text>
+  <text x="62" y="158" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="-1" fill="#FFFFFF">TORCH</text>
+  <text x="64" y="208" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600" fill="#FFFFFF" opacity="0.92">The screen is the light.</text>
+  <text x="64" y="250" font-family="Arial, Helvetica, sans-serif" font-size="22" font-style="italic" fill="#FDBA74">One orb. Instant light.</text>
+  <rect x="64" y="282" width="190" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="159.0" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Screen light</text><rect x="268" y="282" width="73" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="304.5" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">SOS</text><rect x="355" y="282" width="125" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="417.5" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Utility</text>
+</svg>

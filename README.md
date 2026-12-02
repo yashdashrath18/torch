@@ -1,4 +1,6 @@
-# Torch — The screen is the light
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Torch banner" width="100%">
+</p>
 
 Torch is a torch app prototype where the screen itself is the light. One large orb switches it on, and brightness runs from 5 to 100 percent through a slider, preset chips, or dragging the orb, all kept in sync.
 
